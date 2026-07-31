@@ -1,0 +1,48 @@
+.global-loading__overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000; /* above the header (1000) and login modal (1000) */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(18, 54, 10, 0.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  animation: global-loading-fade-in 0.18s ease;
+}
+
+@keyframes global-loading-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.global-loading__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.global-loading__message {
+  margin: 0;
+
+  max-width: 20rem;
+  color: var(--color-on-brand);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  text-shadow: 0 2px 10px rgba(18, 54, 10, 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .global-loading__overlay {
+    animation: none;
+  }
+}

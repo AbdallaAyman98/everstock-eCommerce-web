@@ -1,0 +1,447 @@
+.faqs-page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 3rem clamp(1rem, 3vw, 2rem) 4rem;
+  color: var(--color-brand-primary);
+}
+
+/* ==========================================================
+   Floating Home Button
+========================================================== */
+
+.faqs-home-button {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 64px;
+  height: 64px;
+
+  border-radius: 50%;
+
+  background: var(--color-brand-primary);
+  color: var(--color-on-brand);
+
+  font-size: 1.6rem;
+  text-decoration: none;
+
+  box-shadow:
+    0 12px 24px rgba(18, 54, 10, 0.18),
+    0 24px 40px rgba(18, 54, 10, 0.12);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.faqs-home-button:hover {
+  background: var(--color-brand-secondary);
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 16px 30px rgba(18, 54, 10, 0.22),
+    0 30px 50px rgba(18, 54, 10, 0.15);
+}
+
+.faqs-home-button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 640px) {
+  .faqs-home-button {
+    width: 56px;
+    height: 56px;
+    right: 1rem;
+    bottom: 1rem;
+  }
+}
+.faq-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: rgba(18, 54, 10, 0.75);
+  line-height: 1.7;
+}
+/* ==========================================================
+   Database Reset Section
+========================================================== */
+
+.faq-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: rgba(18, 54, 10, 0.75);
+  line-height: 1.7;
+}
+
+.faq-card li + li {
+  margin-top: 0.35rem;
+}
+
+.faq-card li::marker {
+  color: var(--color-brand-secondary);
+}
+
+.faq-api-card__block ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.faq-api-card__block li {
+  color: rgba(18, 54, 10, 0.75);
+  line-height: 1.7;
+}
+
+.faq-api-card__block li + li {
+  margin-top: 0.4rem;
+}
+
+.faq-card li + li {
+  margin-top: 0.35rem;
+}
+
+.faq-api-card__block p {
+  margin: 0;
+  color: rgba(18, 54, 10, 0.72);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.faq-api-card > h3 {
+  margin: 0 0 0.85rem;
+  color: var(--color-brand-primary);
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.faq-api-card .faq-api-card__block {
+  padding: 1rem;
+  border-radius: 14px;
+  background: var(--color-white);
+  border: 1px solid rgba(18, 54, 10, 0.08);
+}
+.faqs-hero {
+  max-width: 780px;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.faqs-hero__eyebrow,
+.faqs-section__eyebrow {
+  display: inline-flex;
+  color: var(--color-accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.faqs-hero__eyebrow {
+  margin-bottom: 0.9rem;
+}
+
+.faqs-hero h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 5vw, 3.5rem);
+  line-height: 1.08;
+}
+
+.faqs-hero p {
+  max-width: 680px;
+  margin: 1rem auto 0;
+  color: rgba(18, 54, 10, 0.72);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.faqs-section,
+.faqs-schema-banner {
+  margin-bottom: 2rem;
+  border: 1px solid rgba(46, 125, 26, 0.14);
+  border-radius: 24px;
+  background: var(--color-white);
+  box-shadow:
+    0 8px 24px rgba(18, 54, 10, 0.04),
+    0 20px 50px rgba(18, 54, 10, 0.05);
+}
+
+.faqs-section {
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.faqs-section__header {
+  margin-bottom: 1.4rem;
+}
+
+.faqs-section__header h2,
+.faqs-schema-banner h2 {
+  margin: 0.45rem 0 0;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+
+.faqs-schema-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background:
+    linear-gradient(
+      135deg,
+      rgba(46, 125, 26, 0.06),
+      rgba(244, 121, 59, 0.06)
+    ),
+    var(--color-white);
+}
+
+.faqs-schema-banner p {
+  max-width: 720px;
+  margin: 0.65rem 0 0;
+  color: rgba(18, 54, 10, 0.72);
+  line-height: 1.7;
+}
+
+.faqs-schema-banner__button {
+  flex-shrink: 0;
+  padding: 0.95rem 1.4rem;
+  border-radius: 14px;
+  background: var(--color-brand-primary);
+  color: var(--color-on-brand);
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 12px 24px rgba(18, 54, 10, 0.14);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.faqs-schema-banner__button:hover {
+  transform: translateY(-2px);
+  background: var(--color-brand-secondary);
+  box-shadow: 0 16px 32px rgba(18, 54, 10, 0.18);
+}
+
+.faqs-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.faq-card {
+  min-height: 170px;
+  padding: 1.15rem;
+  border: 1px solid rgba(18, 54, 10, 0.1);
+  border-radius: 18px;
+  background: var(--color-surface);
+}
+
+.faq-card h3 {
+  margin: 0 0 0.75rem;
+  color: var(--color-brand-primary);
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.faq-card p {
+  margin: 0;
+  color: rgba(18, 54, 10, 0.72);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.faq-card code {
+  display: inline-flex;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 0.8rem;
+  padding: 0.45rem 0.65rem;
+  overflow-wrap: anywhere;
+  border: 1px solid rgba(46, 125, 26, 0.16);
+  border-radius: 10px;
+  background: rgba(46, 125, 26, 0.08);
+  color: var(--color-brand-secondary);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.faqs-api-list {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.faq-api-card {
+  margin-top: 1rem;
+  padding: 1.2rem;
+  border: 1px solid rgba(18, 54, 10, 0.1);
+  border-radius: 18px;
+  background: var(--color-surface);
+}
+
+.faq-api-card__top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.faq-api-card__top code {
+  flex: 1;
+  min-width: 0;
+  padding: 0.55rem 0.7rem;
+  overflow-wrap: anywhere;
+  border-radius: 12px;
+  background: var(--color-white);
+  color: var(--color-brand-primary);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.faq-api-card__method {
+  flex-shrink: 0;
+  min-width: 72px;
+  padding: 0.45rem 0.65rem;
+  border-radius: 999px;
+  color: var(--color-on-brand);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-align: center;
+}
+
+.faq-api-card__method--get {
+  background: var(--color-brand-secondary);
+}
+
+.faq-api-card__method--post {
+  background: var(--color-accent);
+}
+
+.faq-api-card__method--patch {
+  background: var(--color-brand-subtle);
+}
+
+.faq-api-card__method--delete {
+  background: var(--color-danger);
+}
+
+.faq-api-card__auth {
+  flex-shrink: 0;
+  padding: 0.45rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(18, 54, 10, 0.08);
+  color: var(--color-brand-primary);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.faq-api-card__purpose {
+  margin: 0 0 1rem;
+  color: rgba(18, 54, 10, 0.72);
+  line-height: 1.65;
+}
+
+.faq-api-card__examples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.faq-api-card h3 {
+  margin: 0 0 0.5rem;
+  color: var(--color-brand-primary);
+  font-size: 0.92rem;
+}
+
+.faq-api-card pre {
+  min-height: 180px;
+  max-height: 340px;
+  margin: 0;
+  padding: 1rem;
+  overflow: auto;
+  border: 1px solid rgba(18, 54, 10, 0.1);
+  border-radius: 14px;
+  background: var(--color-white);
+  color: var(--color-brand-primary);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.faq-api-card pre code {
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    'Liberation Mono',
+    monospace;
+}
+
+.faq-api-card__block {
+  margin-top: 1rem;
+}
+
+.faq-api-card__block ul {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding-left: 1.2rem;
+  color: rgba(18, 54, 10, 0.74);
+  line-height: 1.55;
+}
+
+@media (max-width: 960px) {
+  .faqs-schema-banner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .faqs-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .faq-api-card__examples {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .faqs-page {
+    padding-top: 2rem;
+  }
+
+  .faqs-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .faqs-schema-banner,
+  .faqs-section {
+    border-radius: 20px;
+  }
+
+  .faqs-schema-banner__button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .faq-api-card__top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .faq-api-card__method,
+  .faq-api-card__auth {
+    min-width: auto;
+  }
+
+  .faq-api-card__top code {
+    width: 100%;
+  }
+}

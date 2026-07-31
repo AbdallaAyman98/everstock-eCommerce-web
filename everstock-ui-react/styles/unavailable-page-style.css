@@ -1,0 +1,147 @@
+.unavailable__page {
+  position: relative;
+  isolation: isolate;
+
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 1.5rem;
+
+  background: var(--color-on-brand);
+  overflow: hidden;
+}
+
+.unavailable__glow {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+
+  /* Larger glow for stronger lighthouse presence */
+  width: 52rem;
+  height: 52rem;
+
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  contain: paint;
+  will-change: transform, opacity;
+
+  /* Enhanced multi-stop gradient for richer "rays" */
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--color-accent) 28%, transparent) 0%,
+    color-mix(in srgb, var(--color-accent) 12%, transparent) 35%,
+    transparent 75%
+  );
+
+  animation: unavailable-pulse 3.2s ease-in-out infinite;
+}
+
+@keyframes unavailable-pulse {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.12);
+  }
+}
+
+.unavailable__content {
+  position: relative;
+
+  width: min(420px, 100%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+
+  text-align: center;
+}
+
+.unavailable__logo {
+  margin-bottom: 0.25rem;
+}
+
+.unavailable__icon {
+  width: 4.5rem;
+  height: 4.5rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-accent);
+}
+
+.unavailable__icon svg {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.unavailable__title {
+  margin: 0;
+
+  font-size: clamp(1.375rem, 1.1rem + 1vw, 1.625rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-brand-primary);
+}
+
+.unavailable__message {
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--color-brand-primary) 55%, white);
+}
+
+.unavailable__home_link {
+  margin-top: 0.5rem;
+  padding: 0.85rem 1.75rem;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 999px;
+
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  color: var(--color-on-brand);
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-hover));
+
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--color-accent) 32%, transparent);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.unavailable__home_link:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--color-accent) 40%, transparent);
+}
+
+.unavailable__home_link:focus-visible {
+  outline: 2px solid var(--color-brand-primary);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .unavailable__glow {
+    animation: none;
+  }
+
+  .unavailable__home_link:hover {
+    transform: none;
+  }
+}

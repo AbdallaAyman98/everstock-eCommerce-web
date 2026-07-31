@@ -1,0 +1,129 @@
+/* ==========================================================================
+   Product Card Skeleton
+   ========================================================================== */
+
+/* 1. Main Container */
+.product-card-skeleton {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* 2. Media / Image Block */
+.product-card-skeleton__image {
+  aspect-ratio: 1;
+  background: #eef1ee;
+}
+
+/* 3. Content Area & Text Lines */
+.product-card-skeleton__content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.product-card-skeleton__line {
+  background: #eef1ee;
+  border-radius: 6px;
+}
+
+.product-card-skeleton__line--brand {
+  width: 40%;
+  height: 0.7rem;
+}
+
+.product-card-skeleton__line--title {
+  width: 90%;
+  height: 0.95rem;
+}
+
+.product-card-skeleton__line--title-short {
+  width: 60%;
+  height: 0.95rem;
+  margin-top: -0.35rem;
+}
+
+.product-card-skeleton__line--rating {
+  width: 35%;
+  height: 0.8rem;
+}
+
+.product-card-skeleton__line--price {
+  width: 45%;
+  height: 1.1rem;
+  margin-top: 0.1rem;
+}
+
+/* 4. Action Footer & Buttons */
+.product-card-skeleton__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: auto;
+}
+
+.product-card-skeleton__quantity {
+  width: 100px;
+  height: 38px;
+  background: #eef1ee;
+  border-radius: 10px;
+}
+
+.product-card-skeleton__button {
+  flex: 1;
+  height: 38px;
+  background: #eef1ee;
+  border-radius: 10px;
+}
+
+/* ==========================================================================
+   Shimmer Animation Setup
+   ========================================================================== */
+
+/* Establish stacking context for the pseudo-elements */
+.product-card-skeleton__image,
+.product-card-skeleton__line,
+.product-card-skeleton__quantity,
+.product-card-skeleton__button {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Shimmer overlay effect */
+.product-card-skeleton__image::after,
+.product-card-skeleton__line::after,
+.product-card-skeleton__quantity::after,
+.product-card-skeleton__button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.55) 50%,
+    rgba(255, 255, 255, 0) 100__
+  );
+  animation: product-card-skeleton-shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes product-card-skeleton-shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .product-card-skeleton__image::after,
+  .product-card-skeleton__line::after,
+  .product-card-skeleton__quantity::after,
+  .product-card-skeleton__button::after {
+    animation: none;
+  }
+}

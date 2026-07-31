@@ -1,0 +1,250 @@
+/* ── EverStock Hero Section ── */
+
+.hero__container  {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 340px;
+  background: #FFF8F2;
+  border-radius: 14px;
+  overflow: hidden;
+  width: 100%;
+  margin-top: calc(var(--header-height) + 2rem);
+  padding-left: clamp(1rem, 3vw, 2rem);
+  padding-right: clamp(1rem, 3vw, 2rem);
+;
+}
+
+
+
+/* ── Accent blobs ── */
+.hero__blob {
+  position: absolute;
+  border-radius: 50%;
+  background: #F4793B;
+  pointer-events: none;
+}
+.hero__blob--tr  { top: 20px;  right: 20px;  width: 62px; height: 62px; opacity: 0.07; }
+.hero__blob--tr2 { top: 40px;  right: 40px;  width: 36px; height: 36px; opacity: 0.06; }
+.hero__blob--bl  { bottom: 20px; left: 80px; width: 28px; height: 28px; opacity: 0.07; }
+
+/* ── Dot rail ── */
+.hero__dots {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  opacity: 0;
+  animation: heroFadeIn 0.8s ease 0.1s forwards;
+}
+.hero__dot {
+  display: block;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #12360A;
+  opacity: 0.13;
+}
+
+/* ── Left copy panel ── */
+.hero__copy {
+  flex: 0 0 56%;
+  padding: 44px 44px 44px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* ── Eyebrow pill ── */
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(18, 54, 10, 0.08);
+  border-radius: 20px;
+  padding: 6px 16px;
+  margin-bottom: 20px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #12360A;
+  width: fit-content;
+  opacity: 0;
+  animation: heroFadeUp 0.6s ease 0.2s forwards;
+}
+.hero__eyebrow-sep {
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #12360A;
+  opacity: 0.28;
+}
+.hero__eyebrow-cycle {
+  color: #F4793B;
+  display: inline-block;
+  min-width: 48px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* ── Headline ── */
+.hero__headline {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.12;
+  color: #12360A;
+  letter-spacing: -0.5px;
+  margin: 0 0 18px 0;
+}
+.hero__hl-line {
+  display: block;
+  opacity: 0;
+  transform: translateY(16px);
+}
+.hero__hl-line--1 { animation: heroFadeUp 0.7s ease 0.4s forwards; }
+.hero__hl-line--2 { animation: heroFadeUp 0.7s ease 0.6s forwards; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.hero__hl-orange {
+  color: #F4793B;
+  display: inline-block;
+  min-width: 130px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* ── Subheadline ── */
+.hero__sub {
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  color: #12360A;
+  opacity: 0;
+  line-height: 1.7;
+  transform: translateY(10px);
+  animation: heroFadeUp 0.7s ease 0.85s forwards;
+}
+.hero__sub span { opacity: 0.5; }
+
+/* ── Trust badges ── */
+.hero__trust {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 26px;
+  opacity: 0;
+  animation: heroFadeUp 0.7s ease 1.05s forwards;
+}
+
+.hero__trust-item {
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px;
+  color: #000000;
+  opacity: 0.8;
+  letter-spacing: 0.2px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: bold;
+  border-radius: 6px;
+  border-width: 1px;
+  padding: 2px;
+  border-color: #000000;
+}
+.hero__trust-diamond {
+  color: #F4793B;
+  font-size: 9px;
+  opacity: 0.7;
+}
+
+/* ── Right scene ── */
+.hero__scene {
+  flex: 1;
+  position: relative;
+  min-height: 340px;
+  align-self: stretch;
+}
+.hero__svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── SVG item animations ── */
+.hgi {
+  opacity: 0;
+}
+.hgi--1 { animation: heroRiseIn 0.75s ease 0.35s forwards; }
+.hgi--2 { animation: heroRiseIn 0.75s ease 0.55s forwards; }
+.hgi--3 { animation: heroRiseIn 0.75s ease 0.7s  forwards; }
+.hgi--4 { animation: heroRiseIn 0.75s ease 0.85s forwards; }
+.hgi--5 { animation: heroRiseIn 0.75s ease 1s    forwards; }
+.hgi--6 { animation: heroFadeIn 1s    ease 1.2s  forwards; }
+
+/* ── Float loops ── */
+.hfl--a { animation-name: heroRiseIn, heroFloat1; animation-duration: 0.75s, 4.2s; animation-delay: 0.7s, 1.5s; animation-fill-mode: forwards, none; animation-timing-function: ease, ease-in-out; animation-iteration-count: 1, infinite; }
+.hfl--b { animation-name: heroRiseIn, heroFloat2; animation-duration: 0.75s, 5s;   animation-delay: 0.35s,1.8s; animation-fill-mode: forwards, none; animation-timing-function: ease, ease-in-out; animation-iteration-count: 1, infinite; }
+.hfl--c { animation-name: heroRiseIn, heroFloat3; animation-duration: 0.75s, 4.7s; animation-delay: 0.85s,2s;  animation-fill-mode: forwards, none; animation-timing-function: ease, ease-in-out; animation-iteration-count: 1, infinite; }
+
+/* ── Keyframes ── */
+@keyframes heroFadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes heroFadeIn {
+  to { opacity: 1; }
+}
+@keyframes heroRiseIn {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes heroFloat1 {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-7px); }
+}
+@keyframes heroFloat2 {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-9px); }
+}
+@keyframes heroFloat3 {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-5px); }
+}
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  .hgi, .hero__eyebrow, .hero__hl-line, .hero__sub, .hero__trust,
+  .hero__dots, .hfl--a, .hfl--b, .hfl--c {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .hero__container {
+    flex-direction: column;
+    min-height: unset;
+  }
+  .hero__copy {
+    flex: unset;
+    padding: 36px 24px 20px 28px;
+  }
+  .hero__scene {
+    width: 100%;
+    min-height: 220px;
+    align-self: auto;
+  }
+  .hero__headline {
+    font-size: 32px;
+  }
+}

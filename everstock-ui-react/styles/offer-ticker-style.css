@@ -1,0 +1,58 @@
+.offer-ticker {
+  width: 100%;
+  overflow: hidden;
+
+  background-color: var(--color-danger);
+}
+
+.offer-ticker__track {
+  display: flex;
+  width: max-content;
+
+  animation: offer-ticker-scroll 22s linear infinite;
+}
+
+.offer-ticker:hover .offer-ticker__track {
+  animation-play-state: paused;
+}
+
+.offer-ticker__group {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.offer-ticker__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  padding: 0.55rem 2.5rem;
+
+  color: var(--color-on-brand);
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.offer-ticker__item svg {
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+@keyframes offer-ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    /* Exactly half the track's width, since it's made of two
+       identical groups placed side by side. */
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offer-ticker__track {
+    animation-duration: 60s;
+  }
+}

@@ -1,0 +1,51 @@
+:root {
+  /* =====================================================
+     PALETTE
+     Raw color values — do not use directly in components
+     ===================================================== */
+
+  --color-green-900: #12360A;
+  --color-green-600: #2E7D1A;
+  --color-green-400: #4CAF50;
+
+  --color-orange-500: #F4793B;
+  --color-orange-400: #FF9A5C;
+
+  --color-red-500: #E24B4A;
+
+  --color-white: #FFFFFF;
+  --color-off-white: #FFF8F4;
+
+  /* =====================================================
+     BRAND TOKENS
+     ===================================================== */
+
+  --color-brand-primary: var(--color-green-900);
+  --color-brand-secondary: var(--color-green-600);
+  --color-brand-subtle: var(--color-green-400);
+
+  /* =====================================================
+     ACCENT TOKENS
+     ===================================================== */
+
+  --color-accent: var(--color-orange-500);
+  --color-accent-hover: var(--color-orange-400);
+
+  /* =====================================================
+     FEEDBACK TOKENS
+     ===================================================== */
+
+  --color-danger: var(--color-red-500);
+
+  /* =====================================================
+     SURFACE TOKENS
+     ===================================================== */
+
+  --color-surface: var(--color-off-white);
+
+  /* =====================================================
+     TEXT TOKENS
+     ===================================================== */
+
+  --color-on-brand: var(--color-white);
+}
